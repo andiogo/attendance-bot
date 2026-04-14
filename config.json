@@ -1,0 +1,17 @@
+{
+  "token": "YOUR_BOT_TOKEN",
+  "channelName": "presenças",
+  "startDate": "2026-04-18",
+  "team": [
+    { "id": "joao_p", "name": "João Pissarra" },
+    { "id": "diogo", "name": "Diogo Castro" },
+    { "id": "vicky", "name": "Vicky Palmieri" },
+    { "id": "joao_s", "name": "João Santos" },
+    { "id": "julia", "name": "Julia Teles" },
+    { "id": "luis", "name": "Luís Saraiva" },
+    { "id": "pedro", "name": "Pedro Cântara" },
+    { "id": "renato", "name": "Renato Graça" },
+    { "id": "rodrigo", "name": "Rodrigo Cabral" },
+    { "id": "solange", "name": "Solange Sampaio" }
+  ]
+}
